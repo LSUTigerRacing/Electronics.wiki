@@ -1,0 +1,1 @@
+Brake Sensor Plausibility Device - Prevents driver from using gas pedal and brakes at the same time.
